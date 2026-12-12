@@ -11,7 +11,7 @@ import html
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = "https://github.com/users/wowito68/contributions"
 DESTINATION = ROOT / "assets" / "snake.svg"
-COLORS = ("#3b4a53", "#286d77", "#3b9ca6", "#67c8ce", "#a3efed")
+COLORS = ("#2b2933", "#3b1a78", "#6d28d9", "#8b5cf6", "#c4b5fd")
 MONTHS = ("ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic")
 
 
@@ -77,8 +77,8 @@ def render(days):
 <title id="title">Contribuciones de GitHub de Guillermo Álvarez</title>
 <desc id="desc">Calendario público de {first.isoformat()} a {days[-1][0].isoformat()}, con una línea animada que lo recorre.</desc>
 <style>
-text{{font:11px system-ui,sans-serif;fill:#9ba9b0}}
-.snake{{fill:none;stroke:#b3faf4;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:62 {distance};animation:travel 15s linear infinite;filter:drop-shadow(0 0 5px #62d7dc)}}
+text{{font:11px system-ui,sans-serif;fill:#a7a3b3}}
+.snake{{fill:none;stroke:#ddd6fe;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:62 {distance};animation:travel 15s linear infinite;filter:drop-shadow(0 0 5px #8b5cf6)}}
 @keyframes travel{{to{{stroke-dashoffset:-{distance + 62}}}}}
 @media(prefers-reduced-motion:reduce){{.snake{{animation:none;stroke-dashoffset:0}}}}
 </style>
